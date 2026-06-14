@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Промо-Постер с Гарантией</title>
+    <style>
+        body {
+            background-color: #0d1117;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto;
+        }
+        /* Размер 600х600 — идеальный квадрат для постов и сторис */
+        .poster {
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle at center, #1f293d 0%, #0d1117 100%);
+            border: 4px solid #58a6ff;
+            border-radius: 20px;
+            padding: 40px;
+            box-sizing: border-box;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 0 40px rgba(88, 166, 255, 0.25);
+            overflow: hidden;
+        }
+        /* Декоративная сетка на фоне */
+        .poster::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 20px 20px;
+            z-index: 1;
+        }
+        .content {
+            z-index: 2;
+            text-align: center;
+        }
+        .tag {
+            background: #ffb020;
+            color: #0d1117;
+            font-weight: 900;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        h1 {
+            color: #fff;
+            font-size: 2.3rem;
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+        h1 span {
+            color: #58a6ff;
+        }
+        .service-list {
+            color: #8b949e;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+        .discount-box {
+            background: rgba(255, 75, 43, 0.1);
+            border: 2px dashed #ff4b2b;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        .discount-value {
+            font-size: 3.8rem;
+            font-weight: 900;
+            color: #ff4b2b;
+            line-height: 1;
+            text-shadow: 0 0 20px rgba(255, 75, 43, 0.3);
+        }
+        .discount-desc {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-top: 8px;
+            font-weight: 600;
+        }
+        /* Новый блок гарантии */
+        .warranty-badge {
+            background: rgba(46, 164, 79, 0.15);
+            border: 1px solid #2ea44f;
+            color: #56d364;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .footer-info {
+            z-index: 2;
+            text-align: center;
+            border-top: 1px solid #30363d;
+            padding-top: 20px;
+        }
+        .deadline {
+            color: #ffb020;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .cta {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background: #2ea44f;
+            padding: 10px 25px;
+            border-radius: 8px;
+            display: inline-block;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster">
+        <div class="content">
+            <div class="tag">Горящее предложение</div>
+            <h1>Удалённый ремонт <span>смартфонов & ПО</span></h1>
+            <div class="service-list">Разблокировка (FRP / Аккаунты) • Прошивка • Восстановление</div>
+            
+            <div class="discount-box">
+                <div class="discount-value">-20% СКИДКА</div>
+                <div class="discount-desc">На любой первый заказ!</div>
+            </div>
+
+            <!-- Плашка гарантии -->
+            <div class="warranty-badge">
+                🛡️ ОФИЦИАЛЬНАЯ ГАРАНТИЯ 1 МЕСЯЦ
+            </div>
+        </div>
+        
+        <div class="footer-info">
+            <div class="deadline">🔥 Только для первых 10 клиентов до конца июня!</div>
+            <a href="#" class="cta">Для заказа пишите: @Ваш_Telegram</a>
+        </div>
+    </div>
+
+</body>
+</html>
